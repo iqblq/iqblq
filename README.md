@@ -33,7 +33,7 @@ An integrated cloud executive portal uniting regional APBN/TKD budget monitoring
 | :--- | :--- | :--- |
 | **[SIAKAD — Student Data Management System](https://github.com/iqblq/siakad-fullstack)** *(Capstone BPVP Banda Aceh)* | Real-time analytics dashboard with dual-view (Table & Card Grid), live multi-filter search, CRUD validation, and CSV/JSON export. | `React` · `Tailwind CSS` · `SWR` · `Node.js` · `Express v5` · `MySQL` |
 | **[Product Management System](https://github.com/iqblq/product-management-fullstack)** *(Fullstack REST API)* | Product catalog & inventory CRUD app powered by Express v5 REST API with MySQL2 connection pooling and modular React UI. | `React` · `Tailwind CSS` · `Node.js` · `Express v5` · `MySQL2` |
-| **SehatBot — AI Stunting Education Agent** *(Undergraduate Thesis)* | Webhook-driven LangChain AI Agent (Google Gemini + n8n) with anti-hallucination health-facility tool calling, windowed memory, and automated Google Sheets evaluation logging. | `Google Gemini API` · `n8n AI Agent` · `Tool Calling` · `Python` |
+| **[SehatBot — AI Stunting Education Agent](https://github.com/iqblq/Literasi-Pencegahan-Stunting-untuk-Remaja-SMA)** *(Undergraduate Thesis)* | Webhook-driven LangChain AI Agent (Google Gemini + n8n) with anti-hallucination health-facility tool calling, windowed memory, and automated Google Sheets evaluation logging. | `TypeScript` · `Google Gemini API` · `n8n AI Agent` · `Tool Calling` |
 
 ---
 
